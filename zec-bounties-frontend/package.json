@@ -4,10 +4,10 @@
   "private": true,
   "packageManager": "yarn@4.18.1",
   "scripts": {
-    "build": "next build",
-    "dev": "next dev",
+    "build": "node init && next build",
+    "dev": "node init && next dev",
     "lint": "eslint .",
-    "start": "next start",
+    "start": "node init && next start",
     "test:a11y": "playwright test tests/accessibility",
     "test:a11y:headed": "playwright test tests/accessibility --headed",
     "test:browser": "playwright test --config playwright.browser.config.ts",
